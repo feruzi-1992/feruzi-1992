@@ -64,7 +64,7 @@ Explore my repositories to discover projects involving:
 - Business Management Systems
 - Student Information Systems
 - Web Applications
-- Portfolio Development
+- Portfolio Development 
 - Enterprise Software Solutions
 
 ### 🛠️ Technical Skills
