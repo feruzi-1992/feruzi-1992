@@ -1,3 +1,5 @@
+
+
 # Hi, I'm Developer Feruzi 👋
 
 ### Full-Stack Software Developer | 10+ Years of Experience
@@ -64,6 +66,38 @@ Explore my repositories to discover projects involving:
 - Web Applications
 - Portfolio Development
 - Enterprise Software Solutions
+
+### 🛠️ Technical Skills
+
+- **Backend:** PHP, Laravel, Java, Spring Boot, Python, C#
+- **Frontend:** HTML, CSS, JavaScript, React, TypeScript
+- **Mobile:** Flutter
+- **Database:** MySQL, PostgreSQL, SQL
+- **Tools:** Git, GitHub, VS Code, Cursor
+- **Other:** REST APIs, System Administration, Linux
+
+### 🚀 Featured Projects
+
+- **Portfolio:** Personal developer portfolio
+- **Online Application System:** Student admission management
+- **Student Record Management System:** Academic and examination management
+- **PrimoSoftware:** Business software solutions
+
+### 🎯 Currently Learning
+
+- Advanced Java & Spring Boot
+- React & TypeScript
+- Applied Artificial Intelligence
+- Cloud Computing and SaaS Architecture
+
+### 📫 Connect With Me
+
+- GitHub: https://github.com/feruzi-1992
+- LinkedIn: https://linkedin.com/in/mohammed-feruzi-b14588157
+- Email: engineerferuzi@gmail.com
+
+---
+⭐ Building technology that transforms businesses.
 
 ## 📊 GitHub Statistics
 
